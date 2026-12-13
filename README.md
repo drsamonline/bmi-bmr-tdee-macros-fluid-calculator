@@ -4,7 +4,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="bmi-bmr-tdee-macros-fluid-calculator — A single-file clinical calculator — BMI, BMR (Mifflin–St Jeor), TDEE, macros, fluids and body composition, with Indian and WHO cut-offs in English, Hindi and Gujarati." width="100%">
+  <img src="assets/readme/card.svg" alt="bmi-bmr-tdee-macros-fluid-calculator: A single-file clinical calculator - BMI, BMR (Mifflin - St Jeor), TDEE, macros, fluids and body composition, with Indian and WHO cut-offs in English, Hindi and Gujarati." width="100%">
 </p>
 <!-- visual:end -->
 
