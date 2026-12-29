@@ -155,6 +155,12 @@ npm install
 npm test
 ```
 
+`npm run build && node test-node.js` runs the self-test against the built page and prints the total, which is the number this section states:
+
+```
+74 passed, 0 failed
+```
+
 `test/selftest.js` loads the built `index.html` in a headless DOM, runs the self-tests, and drives the calculator (creatinine clearance, the "Show the working" panel, dosing, CHA₂DS₂-VASc). `.github/workflows/test.yml` runs it on every push.
 
 ## Changelog

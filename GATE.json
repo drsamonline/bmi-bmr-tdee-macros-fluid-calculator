@@ -1,0 +1,4 @@
+{
+  "$comment": "The runner the gate should use. The self-test drives the BUILT page, not src/, and the build output is not committed \u2014 so `npm run build` runs first, exactly as this repository's own `.github/workflows/test.yml` does (npm install, npm run build, npm test).",
+  "runner": "npm run build --silent && node test-node.js"
+}
